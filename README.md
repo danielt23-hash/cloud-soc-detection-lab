@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project demonstrates the design and operation of a cloud-based Security Operations Center environment using Microsoft Azure and Microsoft Sentinel.
+This project shows the design and operation of a cloud based Security Operations Center environment using Microsoft Azure and Microsoft Sentinel.
 
 The lab focuses on collecting security logs, simulating common attacks, creating KQL detection rules, investigating alerts, and documenting incidents.
 
